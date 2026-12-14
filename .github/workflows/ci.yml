@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes:
+    name: Testes (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Servidor sobe e lista as ferramentas por stdio
+        run: |
+          node -e "
+          import('@modelcontextprotocol/sdk/client/index.js').then(async ({ Client }) => {
+            const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js');
+            const c = new Client({ name: 'ci', version: '1' });
+            await c.connect(new StdioClientTransport({ command: 'node', args: ['dist/index.js'] }));
+            const { tools } = await c.listTools();
+            console.log(tools.length + ' ferramentas:', tools.map(t => t.name).join(', '));
+            if (tools.length !== 15) process.exit(1);
+            await c.close();
+          });"

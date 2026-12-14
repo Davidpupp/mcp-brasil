@@ -1,0 +1,52 @@
+{
+  "name": "mcp-brasil",
+  "version": "1.0.0",
+  "description": "Servidor MCP que dá a assistentes de IA ferramentas brasileiras: CEP, CNPJ, boleto, PIX com QR Code, dias úteis, câmbio PTAX, FIPE, Selic e domínios .br.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "mcp-brasil": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "inspector": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "brasil",
+    "cep",
+    "cnpj",
+    "pix",
+    "boleto",
+    "brasilapi",
+    "ai-agents"
+  ],
+  "author": "Davi Pupp (https://github.com/Davidpupp)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidpupp/mcp-brasil.git"
+  },
+  "homepage": "https://github.com/Davidpupp/mcp-brasil#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "tostao": "github:Davidpupp/tostao#v1.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  }
+}

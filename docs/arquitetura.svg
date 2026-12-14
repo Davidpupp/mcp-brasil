@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14302a"/>
+      <stop offset="1" stop-color="#0b1c17"/>
+    </linearGradient>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#f2d53c"/>
+    </marker>
+  </defs>
+  <rect width="880" height="330" rx="18" fill="url(#fundo)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 66H880M0 132H880M0 198H880M0 264H880M176 0V330M352 0V330M528 0V330M704 0V330"/>
+  </g>
+
+  <!-- cliente -->
+  <rect x="32" y="112" width="190" height="106" rx="12" fill="#0a1512" stroke="#ece6d3" stroke-opacity=".35"/>
+  <text x="127" y="148" fill="#ece6d3" font-size="13" text-anchor="middle" font-weight="700">assistente de IA</text>
+  <text x="127" y="172" fill="#ece6d3" fill-opacity=".6" font-size="11" text-anchor="middle">Claude · Cursor</text>
+  <text x="127" y="190" fill="#ece6d3" fill-opacity=".6" font-size="11" text-anchor="middle">VS Code · qualquer MCP</text>
+
+  <path d="M228 165H318" stroke="#f2d53c" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="273" y="155" fill="#f2d53c" font-size="11" text-anchor="middle">stdio</text>
+
+  <!-- servidor -->
+  <rect x="324" y="78" width="232" height="174" rx="14" fill="#f2d53c"/>
+  <text x="440" y="116" fill="#10261e" font-size="20" text-anchor="middle" font-weight="800">mcp-brasil</text>
+  <text x="440" y="140" fill="#10261e" font-size="11.5" text-anchor="middle">15 ferramentas</text>
+  <text x="440" y="158" fill="#10261e" font-size="11.5" text-anchor="middle">somente leitura</text>
+  <text x="440" y="190" fill="#10261e" fill-opacity=".75" font-size="10.5" text-anchor="middle">valida antes de consultar</text>
+  <text x="440" y="207" fill="#10261e" fill-opacity=".75" font-size="10.5" text-anchor="middle">erros em português</text>
+  <text x="440" y="224" fill="#10261e" fill-opacity=".75" font-size="10.5" text-anchor="middle">"hoje" no fuso de Brasília</text>
+
+  <!-- destinos -->
+  <path d="M562 118C600 118 600 72 640 72" fill="none" stroke="#f2d53c" stroke-width="2" marker-end="url(#seta)"/>
+  <path d="M562 165H640" stroke="#f2d53c" stroke-width="2" marker-end="url(#seta)"/>
+  <path d="M562 212C600 212 600 258 640 258" fill="none" stroke="#f2d53c" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#seta)"/>
+
+  <rect x="646" y="38" width="204" height="68" rx="10" fill="#0a1512" stroke="#7bd88f" stroke-opacity=".6"/>
+  <text x="662" y="64" fill="#7bd88f" font-size="12.5" font-weight="700">local · tostão</text>
+  <text x="662" y="84" fill="#ece6d3" fill-opacity=".7" font-size="10.5">PIX + QR · boleto · CPF/CNPJ</text>
+  <text x="662" y="99" fill="#ece6d3" fill-opacity=".7" font-size="10.5">feriados · dias úteis</text>
+
+  <rect x="646" y="131" width="204" height="68" rx="10" fill="#0a1512" stroke="#ece6d3" stroke-opacity=".35"/>
+  <text x="662" y="157" fill="#ece6d3" font-size="12.5" font-weight="700">BrasilAPI</text>
+  <text x="662" y="177" fill="#ece6d3" fill-opacity=".7" font-size="10.5">CEP · CNPJ · bancos · DDD</text>
+  <text x="662" y="192" fill="#ece6d3" fill-opacity=".7" font-size="10.5">PTAX · Selic · IBGE · .br</text>
+
+  <rect x="646" y="224" width="204" height="68" rx="10" fill="#0a1512" stroke="#ece6d3" stroke-opacity=".2" stroke-dasharray="4 4"/>
+  <text x="662" y="250" fill="#ece6d3" fill-opacity=".85" font-size="12.5" font-weight="700">fallback FIPE</text>
+  <text x="662" y="270" fill="#ece6d3" fill-opacity=".7" font-size="10.5">quando a fonte principal</text>
+  <text x="662" y="285" fill="#ece6d3" fill-opacity=".7" font-size="10.5">estiver fora do ar</text>
+</svg>
